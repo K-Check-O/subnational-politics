@@ -73,11 +73,11 @@
    "kaiha": [
     {
      "name": "自由民主党",
-     "seats": 17
+     "seats": 16
     },
     {
      "name": "希望いわて",
-     "seats": 14
+     "seats": 13
     },
     {
      "name": "いわて新政会",
@@ -92,15 +92,23 @@
      "seats": 2
     },
     {
+     "name": "参政党",
+     "seats": 1
+    },
+    {
      "name": "社民党",
      "seats": 1
     },
     {
      "name": "公明党",
      "seats": 1
+    },
+    {
+     "name": "無所属",
+     "seats": 1
     }
    ],
-   "fetchedAt": "2026-11-10"
+   "fetchedAt": "2026-11-23"
   },
   "宮城県": {
    "url": "https://www.pref.miyagi.jp/site/kengikai/18meibo-kaiha.html",
@@ -205,7 +213,7 @@
    "kaiha": [
     {
      "name": "自由民主党福島県議会議員会",
-     "seats": 28
+     "seats": 31
     },
     {
      "name": "福島県議会県民連合議員会",
@@ -224,7 +232,7 @@
      "seats": 2
     }
    ],
-   "fetchedAt": "2026-11-10"
+   "fetchedAt": "2026-11-23"
   },
   "茨城県": {
    "url": "https://www.pref.ibaraki.jp/gikai/meibo/meibo_2.htm",
@@ -807,7 +815,7 @@
    "kaiha": [
     {
      "name": "新政みえ",
-     "seats": 19
+     "seats": 18
     },
     {
      "name": "自由民主党",
@@ -826,6 +834,10 @@
      "seats": 2
     },
     {
+     "name": "無所属",
+     "seats": 1
+    },
+    {
      "name": "日本共産党",
      "seats": 1
     },
@@ -834,7 +846,7 @@
      "seats": 1
     }
    ],
-   "fetchedAt": "2026-11-10"
+   "fetchedAt": "2026-11-23"
   },
   "滋賀県": {
    "url": "https://www.shigaken-gikai.jp/g07_Kaiha.asp",
@@ -1584,10 +1596,6 @@
      "seats": 1
     },
     {
-     "name": "無所属の会チームひむか",
-     "seats": 1
-    },
-    {
      "name": "未来への風",
      "seats": 1
     },
@@ -1596,7 +1604,7 @@
      "seats": 1
     }
    ],
-   "fetchedAt": "2026-11-10"
+   "fetchedAt": "2026-11-23"
   },
   "鹿児島県": {
    "url": "https://www.pref.kagoshima.jp/aa02/gikai/giin/kaiha/index.html",
