@@ -704,7 +704,8 @@
      "seats": 1
     }
    ],
-   "fetchedAt": "2026-11-16"
+   "fetchedAt": "2026-11-16",
+   "stale": true
   },
   "長野県": {
    "url": "https://www.pref.nagano.lg.jp/gikai/gikai/giin/toha.html",
